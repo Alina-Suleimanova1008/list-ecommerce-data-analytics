@@ -1,6 +1,6 @@
-Olist E-commerce Data Analytics
+# Olist E-commerce Data Analytics
 
-Project Overview
+## Project Overview
 An end-to-end data analytics project based on the Brazilian Olist e-commerce dataset. The project explores sales performance, product categories, customer behavior, delivery efficiency, and customer satisfaction.
 The goal is to identify business patterns and translate analytical findings into actionable insights.
 
@@ -10,7 +10,7 @@ Business Questions
 * How active are customers, and how frequently do they make repeat purchases?
 * How does delivery performance affect customer satisfaction?
 * Which business areas may benefit from improvement?
-* 
+
 Tools & Technologies
 * Python: Pandas, NumPy, Matplotlib
 * SQL: SQLite, aggregations, JOINs, CTEs, window functions
